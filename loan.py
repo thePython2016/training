@@ -310,7 +310,7 @@ html, body, [class*="css"] {
 def load_models():
     model       = pkl.load(open("model.pkl", "rb"))
     transformer = pkl.load(open("Transformer_.pkl", "rb"))
-    enc         = pkl.load(open("enc.pkl", "rb"))
+    enc         = pkl.load(open("label.pkl", "rb"))
     return model, transformer, enc
 
 try:
